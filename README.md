@@ -20,3 +20,4 @@ Please see `GRN-LGT/run_sh`.
 
 Download the DeepGene model parameters using this [link](https://drive.google.com/file/d/168GNy3zA8aqlZ1Wq8mR6aHthF3CLmczV/view?usp=drive_link) and put them in the directory `GRN-LGT/gene_emb_model_params` after downloading.
 
+
